@@ -1,0 +1,5 @@
+.DS_Store
+/.claude/
+# Copies of a Kindle. They hold sign-ins, so never commit them.
+/kindle-backup-*/
+/*.bundle

@@ -1,0 +1,8 @@
+[submodule "sleeve"]
+	path = sleeve
+	url = https://github.com/wasi-master/sleeve.git
+	branch = main
+[submodule "inkling"]
+	path = inkling
+	url = https://github.com/wasi-master/inkling.git
+	branch = main
