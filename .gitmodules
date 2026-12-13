@@ -6,3 +6,7 @@
 	path = inkling
 	url = https://github.com/wasi-master/inkling.git
 	branch = main
+[submodule "kpm-repo"]
+	path = kpm-repo
+	url = https://github.com/wasi-master/kpm-repo.git
+	branch = main
